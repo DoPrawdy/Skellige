@@ -1,1 +1,1 @@
-"Skellige" is an attempt to recreate the Witcher 3 Ard Skellig Village theme, by adding ambient sounds to a great hammered dulcimer cover by LAGNAETTI: https://www.youtube.com/watch?v=GONG7mt9194
+"Skellige" is an attempt to recreate the Witcher 3 Ard Skellig Village theme, by adding ambient sounds to a great hammered dulcimer cover by LAGNAETTI. I was really impressed by the cover, and curious what would be the effect of adding a few ambient sounds. So here it is. 
