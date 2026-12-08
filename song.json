@@ -1,10 +1,20 @@
 {
   "unit": 27429,
   "loops": {
-    "dulcimer": [[0, 4, {"end_offset": -1000}]],
-    "bass": [[0, 4, {"volume_modifier": -8}]],
-    "keys_mid": [[1, 4]],
-    "keys_high": [[2, 3, {"volume_modifier": 3}]]
-    
+    "dulcimer": [
+      [0, 4, {"end_offset": -1000}]
+    ],
+    "bass": [
+      [0, 4, {"volume_modifier": -8}]
+    ],
+    "keys_mid": [
+      [1, 4]
+    ],
+    "keys_high": [
+      [2, 3, {"volume_modifier": 3}]
+    ]
+  },
+  "sampled": {
+    "dulcimer": "LAGNAETTI: https://www.youtube.com/watch?v=GONG7mt9194"
   }
 }
